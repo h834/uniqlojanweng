@@ -1,0 +1,15 @@
+package b3;
+
+import android.net.Uri;
+import java.util.List;
+import java.util.Map;
+
+/* compiled from: ExtractorsFactory.java */
+/* loaded from: classes.dex */
+public interface q {
+    n[] a();
+
+    default n[] b(Uri uri, Map<String, List<String>> map) {
+        return a();
+    }
+}

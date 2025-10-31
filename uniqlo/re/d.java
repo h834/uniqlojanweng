@@ -1,0 +1,7 @@
+package re;
+
+/* compiled from: ComponentFactory.java */
+/* loaded from: classes2.dex */
+public interface d<T> {
+    Object g(r rVar);
+}

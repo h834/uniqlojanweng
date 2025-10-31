@@ -1,0 +1,8 @@
+package br;
+
+/* compiled from: SimplePlainQueue.java */
+/* loaded from: classes2.dex */
+public interface e<T> extends f<T> {
+    @Override // br.f
+    T poll();
+}

@@ -1,0 +1,13 @@
+package okhttp3.internal.concurrent;
+
+import kotlin.Metadata;
+
+/* compiled from: TaskQueue.kt */
+@Metadata
+/* loaded from: classes2.dex */
+public final class TaskQueue$schedule$2 extends Task {
+    @Override // okhttp3.internal.concurrent.Task
+    public final long a() {
+        throw null;
+    }
+}

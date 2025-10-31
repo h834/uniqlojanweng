@@ -1,0 +1,19 @@
+package com.google.android.gms.internal.p002firebaseauthapi;
+
+import java.util.Iterator;
+
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: com.google.firebase:firebase-auth@@23.1.0 */
+/* loaded from: classes.dex */
+public final class zzaa implements zzad {
+    private final /* synthetic */ zzh zza;
+
+    public zzaa(zzh zzhVar) {
+        this.zza = zzhVar;
+    }
+
+    @Override // com.google.android.gms.internal.p002firebaseauthapi.zzad
+    public final /* synthetic */ Iterator zza(zzx zzxVar, CharSequence charSequence) {
+        return new zzz(this, zzxVar, charSequence, this.zza);
+    }
+}

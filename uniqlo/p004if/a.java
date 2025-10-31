@@ -1,0 +1,6 @@
+package p004if;
+
+/* compiled from: ComponentLoader.java */
+/* loaded from: classes2.dex */
+public interface a {
+}

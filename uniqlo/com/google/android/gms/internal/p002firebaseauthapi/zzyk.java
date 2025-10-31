@@ -1,0 +1,16 @@
+package com.google.android.gms.internal.p002firebaseauthapi;
+
+import java.security.Provider;
+import javax.crypto.Cipher;
+
+/* compiled from: com.google.firebase:firebase-auth@@23.1.0 */
+/* loaded from: classes.dex */
+public final class zzyk implements zzyl<Cipher> {
+    @Override // com.google.android.gms.internal.p002firebaseauthapi.zzyl
+    public final /* synthetic */ Cipher zza(String str, Provider provider) {
+        if (provider == null) {
+            return Cipher.getInstance(str);
+        }
+        return Cipher.getInstance(str, provider);
+    }
+}

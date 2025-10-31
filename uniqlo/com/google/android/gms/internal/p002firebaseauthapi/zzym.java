@@ -1,0 +1,16 @@
+package com.google.android.gms.internal.p002firebaseauthapi;
+
+import java.security.KeyFactory;
+import java.security.Provider;
+
+/* compiled from: com.google.firebase:firebase-auth@@23.1.0 */
+/* loaded from: classes.dex */
+public final class zzym implements zzyl<KeyFactory> {
+    @Override // com.google.android.gms.internal.p002firebaseauthapi.zzyl
+    public final /* synthetic */ KeyFactory zza(String str, Provider provider) {
+        if (provider == null) {
+            return KeyFactory.getInstance(str);
+        }
+        return KeyFactory.getInstance(str, provider);
+    }
+}

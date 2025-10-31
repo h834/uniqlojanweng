@@ -1,0 +1,89 @@
+package fk;
+
+import com.uniqlo.sg.catalogue.R;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: TextEREnum.kt */
+/* loaded from: classes2.dex */
+public final class j {
+    private static final /* synthetic */ fs.a $ENTRIES;
+    private static final /* synthetic */ j[] $VALUES;
+
+    @NotNull
+    public static final a Companion;
+    private final int colorRes;
+
+    @NotNull
+    private final String type;
+    public static final j PRIMARY_DARK = new j("PRIMARY_DARK", 0, "primary-dark", R.color.text_primary_dark);
+    public static final j ERROR = new j("ERROR", 1, "error", R.color.text_error);
+    public static final j SECONDARY = new j("SECONDARY", 2, "secondary", R.color.text_secondary);
+
+    /* compiled from: TextEREnum.kt */
+    /* loaded from: classes2.dex */
+    public static final class a {
+        public static int a(String str) {
+            j jVar;
+            j[] values = j.values();
+            int length = values.length;
+            int i10 = 0;
+            while (true) {
+                if (i10 < length) {
+                    jVar = values[i10];
+                    if (Intrinsics.a(jVar.getType(), str)) {
+                        break;
+                    }
+                    i10++;
+                } else {
+                    jVar = null;
+                    break;
+                }
+            }
+            if (jVar == null) {
+                jVar = j.PRIMARY_DARK;
+            }
+            return jVar.getColorRes();
+        }
+    }
+
+    private static final /* synthetic */ j[] $values() {
+        return new j[]{PRIMARY_DARK, ERROR, SECONDARY};
+    }
+
+    static {
+        j[] $values = $values();
+        $VALUES = $values;
+        $ENTRIES = fs.b.a($values);
+        Companion = new a();
+    }
+
+    private j(String str, int i10, String str2, int i11) {
+        this.type = str2;
+        this.colorRes = i11;
+    }
+
+    @NotNull
+    public static fs.a<j> getEntries() {
+        return $ENTRIES;
+    }
+
+    public static j valueOf(String str) {
+        return (j) Enum.valueOf(j.class, str);
+    }
+
+    public static j[] values() {
+        return (j[]) $VALUES.clone();
+    }
+
+    public final int getColorRes() {
+        return this.colorRes;
+    }
+
+    @NotNull
+    public final String getType() {
+        return this.type;
+    }
+}

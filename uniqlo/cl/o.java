@@ -1,0 +1,28 @@
+package cl;
+
+import android.net.Uri;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: NewWebLoginViewModel.kt */
+/* loaded from: classes2.dex */
+public final class o extends ms.j implements Function1<Uri, Unit> {
+
+    /* renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ b0 f7529a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public o(b0 b0Var) {
+        super(1);
+        this.f7529a = b0Var;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Unit invoke(Uri uri) {
+        Uri it = uri;
+        Intrinsics.checkNotNullParameter(it, "it");
+        this.f7529a.B.s(it.toString());
+        return Unit.f21786a;
+    }
+}

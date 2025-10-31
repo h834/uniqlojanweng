@@ -1,0 +1,25 @@
+package com.google.android.recaptcha.internal;
+
+/* compiled from: com.google.android.recaptcha:recaptcha@@18.5.1 */
+/* loaded from: classes2.dex */
+public final class zzqm extends zzkm implements zzly {
+    private zzqm() {
+        throw null;
+    }
+
+    public final zzqm zzd(zzqj zzqjVar) {
+        zzm();
+        zzqn.zzj((zzqn) this.zza, (zzql) zzqjVar.zzj());
+        return this;
+    }
+
+    public final zzqm zze(String str) {
+        zzm();
+        zzqn.zzi((zzqn) this.zza, str);
+        return this;
+    }
+
+    public /* synthetic */ zzqm(zzqi zzqiVar) {
+        super(zzqn.zzg());
+    }
+}

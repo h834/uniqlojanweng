@@ -1,0 +1,14 @@
+package pg;
+
+/* compiled from: ConfigurationConstants.java */
+/* loaded from: classes2.dex */
+public final class b extends androidx.datastore.preferences.protobuf.f {
+
+    /* renamed from: b, reason: collision with root package name */
+    public static b f27468b;
+
+    @Override // androidx.datastore.preferences.protobuf.f
+    public final String b() {
+        return "firebase_performance_collection_deactivated";
+    }
+}

@@ -1,0 +1,52 @@
+package sk;
+
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+import sk.m;
+
+/* compiled from: HomeBusinessModel.kt */
+/* loaded from: classes2.dex */
+public final class d extends m {
+
+    /* renamed from: c, reason: collision with root package name */
+    @NotNull
+    public final m.a f30892c;
+
+    /* renamed from: d, reason: collision with root package name */
+    @NotNull
+    public final String f30893d;
+
+    /* renamed from: e, reason: collision with root package name */
+    @NotNull
+    public final String f30894e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public d(@NotNull m.a dest) {
+        super(dest);
+        Intrinsics.checkNotNullParameter(dest, "dest");
+        this.f30892c = dest;
+        String str = dest.f31006a;
+        this.f30893d = str == null ? "" : str;
+        String str2 = dest.f31011f;
+        this.f30894e = str2 != null ? str2 : "";
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if ((obj instanceof d) && Intrinsics.a(this.f30892c, ((d) obj).f30892c)) {
+            return true;
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f30892c.hashCode();
+    }
+
+    @NotNull
+    public final String toString() {
+        return "AppDestination(dest=" + this.f30892c + ")";
+    }
+}

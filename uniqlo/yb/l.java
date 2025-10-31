@@ -1,0 +1,27 @@
+package yb;
+
+import com.google.android.gms.internal.measurement.zzfy;
+
+/* compiled from: com.google.android.gms:play-services-measurement@@22.1.2 */
+/* loaded from: classes.dex */
+public final class l {
+
+    /* renamed from: a, reason: collision with root package name */
+    public final long f37084a;
+
+    /* renamed from: b, reason: collision with root package name */
+    public final long f37085b;
+
+    /* renamed from: c, reason: collision with root package name */
+    public final boolean f37086c;
+
+    /* renamed from: d, reason: collision with root package name */
+    public final zzfy.zzf f37087d;
+
+    public l(long j10, long j11, boolean z10, zzfy.zzf zzfVar) {
+        this.f37084a = j10;
+        this.f37085b = j11;
+        this.f37086c = z10;
+        this.f37087d = zzfVar;
+    }
+}
